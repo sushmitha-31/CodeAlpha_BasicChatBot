@@ -17,7 +17,7 @@ A simple rule-based chatbot built in Python for the *CodeAlpha Internship*.
    python chatbot.py
 4.Type your messages and see the bot's responses.
 
-###Example output
+**##Example output**
 ```
 You: hello
 Bot: Hello! How can I help you today?
